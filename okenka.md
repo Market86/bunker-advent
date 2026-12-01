@@ -31,7 +31,7 @@ Okénko 2 se otevře o půlnoci. 🎄
 nadpis: Odtajněno: co skrývá Bunkr
 foto: fotky/02.jpg
 
-Tyhle dveře nejsou kulisa. 🔒 Z jako zavřeno, O jako otevřeno. Pancéřové dveře krytu, který postavili v době studené války pro případ atomového útoku.
+Tyhle dveře nejsou kulisa. 🔒 Z jako zavřeno, O jako otevřeno. Pancéřové dveře krytu z doby studené války.
 
 Za nimi jsou chodby a místnosti, které z vás ještě nikdo neviděl. Jednou vás tam pustíme.
 
