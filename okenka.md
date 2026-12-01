@@ -80,7 +80,9 @@ foto: fotky/07-alena.jpg
 
 Stačí se zeptat, v Bunkru vám rádi poradíme. 💪 Všichni jsme jednou začínali. 👋
 
-Třeba paní Alena chodí do Bunkru pravidelně a každý trénink začíná na kole. 🚲 Rozehřát se a pak pěkně krok za krokem.
+Třeba paní Alena chodí do Bunkru pravidelně a každý trénink začíná na kole. 🚲
+
+A tip na závěr: v zimě se nezapomeňte pořádně rozehřát. Pár minut na kole nebo na pásu a tělo vám poděkuje. ❄️
 
 ## 8
 nadpis: Holky, tohle je i vaše železo
