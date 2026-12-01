@@ -86,9 +86,11 @@ A tip na závěr: v zimě se nezapomeňte pořádně rozehřát. Pár minut na k
 
 ## 8
 nadpis: Dárek pod stromeček
-foto: fotky/08.jpg
+foto: fotky/08-obalky.jpg
 
 Zase ponožky? 🧦 Letos daruj dárkový poukaz do Bunkru v hodnotě od 500 do 10 000 Kč, nebo rovnou permanentku.
+
+Dostaneš ho v ručně malované obálce. Každá je originál. 🎁
 
 Koupíš je na recepci.
 
