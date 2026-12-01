@@ -66,7 +66,7 @@ Stačí tenisky a chuť. 👟 A máš MultiSport? Platí i u nás.
 
 ## 6
 nadpis: Mikulášská nadílka
-foto: fotky/06.jpg
+foto: fotky/06-mikulas.mp4
 
 Byli jste letos hodní? 🎅 Kdo dneska přijde na trénink, dostane od nás na baru protein zdarma.
 
