@@ -75,12 +75,14 @@ Hříšníci, co tu dlouho nebyli, dostanou taky. Ale čert si je zapíše. 😈
 Dnes máme otevřeno 9–12 a 17–20.
 
 ## 7
-nadpis: Seznamte se: paní Alena
+nadpis: Jste tady noví?
 foto: fotky/07-alena.jpg
 
-Paní Alena chodí do Bunkru pravidelně a každý trénink začíná na kole. 🚲 Rozehřátí je u ní základ, a má pravdu.
+Nebojte se přijít. Všichni jsme jednou začínali. 👋
 
-Jste tady noví? Nebojte se přijít. Všichni jsme jednou začínali a v Bunkru vám rádi poradíme. 💪
+Třeba paní Alena chodí do Bunkru pravidelně a každý trénink začíná na kole. 🚲 Rozehřát se a pak pěkně krok za krokem.
+
+Nevíte si rady se stroji? Stačí se zeptat, v Bunkru vám rádi poradíme. 💪
 
 ## 8
 nadpis: Holky, tohle je i vaše železo
