@@ -18,15 +18,20 @@ nadpis: Advent v Bunkru
 nadpis: Advent v Bunkru je tady
 foto: fotky/01.mp4
 
-Celý prosinec tu každý den otevřeš nové okénko. Tipy od Davida, výzvy, recept i pár dárků. 🎄
+Pravidla krytu na prosinec:
 
-Ať se ti čekání na Vánoce v Bunkru dobře krátí. 💪
+- každý den se otevře jedno okénko
+- dopředu se nekouká, dvířka jsou pancéřová 🔒
+- na výzvy se nejlíp hodí parťák
+- dárky si vyzvedneš u nás, v Bunkru
+
+Okénko 2 se otevře o půlnoci. 🎄
 
 ## 2
 nadpis: Zahřej se, než zvedneš
 foto: fotky/02.jpg
 
-Venku mráz, tělo jak prkno? 🥶 Než sáhneš na činku, dej si 10 minut na kole nebo veslu. Zahřátý sval zvedne víc a nebolí.
+Venku mráz, tělo jak prkno? 🥶 Než sáhneš na činku, dej si 10 minut na kole nebo na pásu. Zahřátý sval zvedne víc a nebolí.
 
 Tip od Davida
 
