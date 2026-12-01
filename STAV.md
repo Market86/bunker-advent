@@ -13,7 +13,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 4 | Výzva: 24 kliků | Morseovka | ✅ |
 | 5 | Přijď nalehko (voda, ručník, skříňka) | Anketa | 📷 |
 | 6 | Mikulášská nadílka | Páka Z → O | ⏳ co bude nadílka · 📷 |
-| 7 | Dřep krok za krokem | Radar | ✅ |
+| 7 | Seznamte se: paní Alena (fotka na kole) | Radar | ⏳ souhlas paní Aleny se jménem |
 | 8 | Holky, tohle je i vaše železo (šatna, polep na zrcadle) | Přísně tajné | ⏳ bude šatna do 8. 12. hotová? · 📷 |
 | 9 | Výzva: plank | Anketa | ⏳ časy Davida a Ondry · 📷 |
 | 10 | Dárek pod stromeček (dárkový poukaz) | Trezor | 📷 |

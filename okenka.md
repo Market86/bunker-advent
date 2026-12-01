@@ -75,12 +75,12 @@ Hříšníci, co tu dlouho nebyli, dostanou taky. Ale čert si je zapíše. 😈
 Dnes máme otevřeno 9–12 a 17–20.
 
 ## 7
-nadpis: Dřep krok za krokem
-foto: fotky/07.jpg
+nadpis: Seznamte se: paní Alena
+foto: fotky/07-alena.jpg
 
-Paty dole, kolena za špičkami, záda rovně. Nejdřív technika, pak váha.
+Paní Alena chodí do Bunkru pravidelně a každý trénink začíná na kole. 🚲 Rozehřátí je u ní základ, a má pravdu.
 
-Nevíš si rady? Zeptej se Davida. 🏋️
+Jste tady noví? Nebojte se přijít. Všichni jsme jednou začínali a v Bunkru vám rádi poradíme. 💪
 
 ## 8
 nadpis: Holky, tohle je i vaše železo
