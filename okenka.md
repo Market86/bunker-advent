@@ -20,10 +20,10 @@ foto: fotky/01.mp4
 
 Pravidla adventu v Bunkru:
 
-- každý den se otevře jedno okénko
+- každý den se otevře jedno okénko 📅
 - dopředu se nekouká, dvířka jsou pancéřová 🔒
-- na výzvy se nejlíp hodí parťák
-- dárky si vyzvedneš u nás, v Bunkru
+- na výzvy se nejlíp hodí parťák 💪
+- dárky si vyzvedneš u nás, v Bunkru 🎁
 
 Okénko 2 se otevře o půlnoci. 🎄
 
