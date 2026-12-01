@@ -38,13 +38,13 @@ Za nimi jsou chodby a místnosti, které z vás ještě nikdo neviděl. Jednou v
 Kdy? To je zatím přísně tajné. 👀
 
 ## 3
-nadpis: Stroje pro děti
+nadpis: Tohle tu ještě nebylo
 foto: fotky/03.jpg, fotky/03b.jpg
 zona: zluta
 
-Věděli jste, že v Bunkru chystáme stroje i pro děti? První barevné kousky už dorazily. 🧒
+Do Bunkru dorazily první stroje pro děti. 🧒 Barevné, menší a připravené na mladé svaly.
 
-Ať mají drobci kde makat, zatímco ty dáváš bench. 💪
+Jak to s nimi bude a kdy si je děti můžou vyzkoušet? Víc prozradíme v příštích dnech. 👀
 
 ## 4
 nadpis: Výzva: 24 kliků
