@@ -75,14 +75,12 @@ Hříšníci, co tu dlouho nebyli, dostanou taky. Ale čert si je zapíše. 😈
 Dnes máme otevřeno 9–12 a 17–20.
 
 ## 7
-nadpis: Jste tady noví?
+nadpis: Nevíte si rady se stroji?
 foto: fotky/07-alena.jpg
 
-Nebojte se přijít. Všichni jsme jednou začínali. 👋
+Stačí se zeptat, v Bunkru vám rádi poradíme. 💪 Všichni jsme jednou začínali. 👋
 
 Třeba paní Alena chodí do Bunkru pravidelně a každý trénink začíná na kole. 🚲 Rozehřát se a pak pěkně krok za krokem.
-
-Nevíte si rady se stroji? Stačí se zeptat, v Bunkru vám rádi poradíme. 💪
 
 ## 8
 nadpis: Holky, tohle je i vaše železo
