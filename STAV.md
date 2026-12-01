@@ -8,7 +8,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 |---|---|---|---|
 | úvod | Text nad kalendářem | – | ✅ |
 | 1 | Advent v Bunkru je tady | Roleta | 📷 |
-| 2 | Odtajněno: co skrývá Bunkr (pancéřové dveře) | Přísně tajné („Co skrývá Bunkr?“) | ✅ |
+| 2 | Odtajněno: co skrývá Bunkr (pancéřové dveře) | Přísně tajné („Co Bunkr skrývá?“) | ✅ |
 | 3 | Stroje pro děti | Obří číslo | ✅ |
 | 4 | Výzva: 24 kliků | Morseovka | ✅ |
 | 5 | Přijď nalehko (voda, ručník, skříňka) | Anketa | 📷 |

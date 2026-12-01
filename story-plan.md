@@ -6,7 +6,7 @@ Ankety: hlasovací pult s tlačítky A/B/C, nálepku Anketa přidáš pod nápis
 | Den | Formát | Text story |
 |---|---|---|
 | 1. 12. | Roleta | Dvířka se otevírají. Jste připravení? |
-| 2. 12. | Přísně tajné | Co skrývá Bunkr? |
+| 2. 12. | Přísně tajné | Co Bunkr skrývá? |
 | 3. 12. | Sprej přes šablonu | Tohle tu ještě nebylo. Poznáš, co to je? |
 | 4. 12. | Morseovka (KLIKY) | Chceš se zahřát? |
 | 5. 12. | Anketa (pult) | Co si vzít do Bunkru? Celou tašku / Tenisky / Nic |
