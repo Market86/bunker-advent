@@ -29,7 +29,7 @@ Okénko 2 se otevře o půlnoci. 🎄
 
 ## 2
 nadpis: Zahřej se, než zvedneš
-foto: fotky/02.jpg, fotky/02b.jpg
+foto: fotky/02.jpg
 
 Venku mráz, tělo jak prkno? 🥶 Než sáhneš na činku, dej si 10 minut na kole nebo na pásu. Zahřátý sval zvedne víc a nebolí.
 
