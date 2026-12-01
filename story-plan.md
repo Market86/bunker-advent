@@ -9,7 +9,7 @@ Ankety: hlasovací pult s tlačítky A/B/C, nálepku Anketa přidáš pod nápis
 | 2. 12. | Přísně tajné | Co Bunkr skrývá? |
 | 3. 12. | Sprej přes šablonu | Tohle tu ještě nebylo. Poznáš, co to je? |
 | 4. 12. | Morseovka (KLIKY) | Chceš se zahřát? |
-| 5. 12. | Anketa (pult) | Co si vzít do Bunkru? Celou tašku / Tenisky / Nic |
+| 5. 12. | Anketa (pult) | Co nejčastěji zapomeneš doma? Ručník / Pití / Visací zámek |
 | 6. 12. | Páka Z → O | Hodní, nebo zlobiví? Dneska se to ukáže. |
 | 7. 12. | Radar | Jste tady noví? Máme vás na radaru. |
 | 8. 12. | Přísně tajné | Dnešní okénko je pro holky. Kluci, nečtěte. |

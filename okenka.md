@@ -57,10 +57,10 @@ odkaz: https://www.facebook.com/bunkertimpo | Facebook
 Natočíš to? Označ nás na Instagramu (@bunker_timpo) nebo na Facebooku (Bunker Timpo) a sdílíme tě. 💪
 
 ## 5
-nadpis: Přijď nalehko
+nadpis: Nic z toho nepotřebuješ
 foto: fotky/05.jpg
 
-Ručník ti půjčíme, věci zamkneš do skříňky a pití máme pro všechny zdarma. 💧
+Ručník ti půjčíme a pití máme pro všechny zdarma. 💧 Visací zámek klidně nech doma, ke skříňce u nás dostaneš klíček. 🔑
 
 Stačí tenisky a chuť. 👟 A máš MultiSport? Platí i u nás.
 
