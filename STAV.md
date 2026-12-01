@@ -14,9 +14,9 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 5 | Přijď nalehko (voda, ručník, skříňka) | Anketa | 📷 |
 | 6 | Mikulášská nadílka | Páka Z → O | ⏳ co bude nadílka · 📷 |
 | 7 | Seznamte se: paní Alena (fotka na kole) | Radar | ⏳ souhlas paní Aleny se jménem |
-| 8 | Holky, tohle je i vaše železo (šatna, polep na zrcadle) | Přísně tajné | ⏳ bude šatna do 8. 12. hotová? · 📷 |
+| 8 | Dárek pod stromeček (dárkový poukaz) | Trezor | 📷 obálka s poukazem |
 | 9 | Výzva: plank | Anketa | ⏳ časy Davida a Ondry · 📷 |
-| 10 | Dárek pod stromeček (dárkový poukaz) | Trezor | 📷 |
+| 10 | Holky, tohle je i vaše železo (dámská šatna) | Přísně tajné | 📷 |
 | 11 | Proteinové nealko prosecco (od 21. 12.) | Obří číslo | 📷 |
 | 12 | Sobota večer | Morseovka | ✅ |
 | 13 | Co se děje v sále (bachata, karate, tance) | Přísně tajné | ✅ |

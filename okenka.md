@@ -85,14 +85,12 @@ Třeba paní Alena chodí do Bunkru pravidelně a každý trénink začíná na 
 A tip na závěr: v zimě se nezapomeňte pořádně rozehřát. Pár minut na kole nebo na pásu a tělo vám poděkuje. ❄️
 
 ## 8
-nadpis: Holky, tohle je i vaše železo
+nadpis: Dárek pod stromeček
 foto: fotky/08.jpg
-odkaz: https://www.instagram.com/bunker_timpo | Instagram
-odkaz: https://www.facebook.com/bunkertimpo | Facebook
 
-Dámská šatna se žehličkou na vlasy, takže z tréninku rovnou do práce nebo na rande. 💅
+Zase ponožky? 🧦 Letos daruj dárkový poukaz do Bunkru v hodnotě od 500 do 10 000 Kč, nebo rovnou permanentku.
 
-A na zrcadle tě čeká vzkaz s logem Bunkru. Vyfoť se u něj, označ nás a sdílíme tě. 📸
+Koupíš je na recepci.
 
 ## 9
 nadpis: Výzva: plank
@@ -106,12 +104,10 @@ Lokty pod ramena, tělo rovně a drž. Kluci z Bunkru to zkusili za tebe:
 Dáš víc? ⏱️ Napiš nám svůj čas do zpráv. Nejlepší ukážeme ve story.
 
 ## 10
-nadpis: Dárek pod stromeček
+nadpis: Holky, tohle je i vaše železo
 foto: fotky/10.jpg
 
-Zase ponožky? 🧦 Letos daruj dárkový poukaz do Bunkru v hodnotě od 500 do 10 000 Kč, nebo rovnou permanentku.
-
-Koupíš je na recepci.
+Vlastní dámská šatna, žehlička na vlasy a zrcadlo, kde se v klidu upravíte. Z tréninku rovnou do práce nebo na rande. 💅
 
 ## 11
 nadpis: Na zdraví i na svaly

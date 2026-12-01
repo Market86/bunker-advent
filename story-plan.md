@@ -12,9 +12,9 @@ Ankety: hlasovací pult s tlačítky A/B/C, nálepku Anketa přidáš pod nápis
 | 5. 12. | Anketa (pult) | Co nejčastěji zapomeneš doma? Ručník / Pití / Visací zámek |
 | 6. 12. | Páka Z → O | Hodní, nebo zlobiví? Dneska se to ukáže. |
 | 7. 12. | Radar | Jste tady noví? Máme vás na radaru. |
-| 8. 12. | Přísně tajné | Dnešní okénko je pro holky. Kluci, nečtěte. |
+| 8. 12. | Trezor 08.12 | Ponožky? Zase? |
 | 9. 12. | Anketa (pult) | Kdo vydrží déle? David / Ondra |
-| 10. 12. | Trezor 10.12 | Ponožky? Zase? |
+| 10. 12. | Přísně tajné | Dnešní okénko je pro holky. Kluci, nečtěte. |
 | 11. 12. | Sprej přes šablonu | Bublinky? V Bunkru? Že by… |
 | 12. 12. | Morseovka (SOBOTA) | Kde je v sobotu večer nejlíp? Nápověda: pod zemí. |
 | 13. 12. | Přísně tajné | Za zdí činkárny se děje něco úplně jiného. |
