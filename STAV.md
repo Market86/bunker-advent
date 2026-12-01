@@ -34,8 +34,8 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 
 ## Před spuštěním
 - [ ] doplnit všechny ⏳
-- [ ] webař nahraje kalendář na bunkertimpo.cz/advent (soubory: index.html, styl.css, kalendar.js, okenka.md, .nojekyll, složky fotky, fonty, logo – složka story a soubory *.md kromě okenka.md na web nepatří)
-- [ ] v kalendar.js přepsat ADRESA_KALENDARE na https://bunkertimpo.cz/advent/
+- [x] kalendář běží na https://advent.bunkertimpo.cz (GitHub Pages + vlastní doména; bunkertimpo.cz/advent fungovat nebude)
+- [x] v kalendar.js je ADRESA_KALENDARE https://advent.bunkertimpo.cz/
 - [ ] přejmenovat FB stránku na Bunker Timpo
 - [ ] plakát s QR na recepci
 - [ ] naplánovat 24 story (IG i FB zvlášť, ankety a odkaz přidat ručně)

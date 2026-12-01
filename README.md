@@ -43,7 +43,7 @@ Přidej na konec adresy `?nahled=1`, např. `https://market86.github.io/bunker-a
 
 **Settings → Pages → Branch: main, složka / (root) → Save.** Za minutu běží na `https://market86.github.io/bunker-advent/`.
 
-Vlastní adresa: webař může udělat přesměrování z `bunkertimpo.cz/advent`, nebo nastavit `advent.bunkertimpo.cz` (Settings → Pages → Custom domain).
+Vlastní adresa: kalendář běží na `https://advent.bunkertimpo.cz` (Settings → Pages → Custom domain). Adresa `bunkertimpo.cz/advent` fungovat nebude.
 
 ## Soubory
 

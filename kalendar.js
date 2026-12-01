@@ -9,8 +9,8 @@
   // Pevné "náhodné" pořadí okének v mřížce
   var PORADI = [7, 15, 2, 21, 11, 18, 4, 23, 9, 1, 13, 20, 16, 6, 24, 10, 3, 19, 12, 22, 5, 17, 8, 14];
   var DNY = ["NE", "PO", "ÚT", "ST", "ČT", "PÁ", "SO"];
-  // Adresa, kterou lidé sdílí (tlačítko Pošli kámošům). Až bude bunkertimpo.cz/advent, přepiš ji sem.
-  var ADRESA_KALENDARE = "https://market86.github.io/bunker-advent/";
+  // Adresa, kterou lidé sdílí (tlačítko Pošli kámošům).
+  var ADRESA_KALENDARE = "https://advent.bunkertimpo.cz/";
   var OSTRE_ADRESY = /(^|\.)github\.io$|(^|\.)bunkertimpo\.cz$/i;
 
   // Náhled: ?nahled=1, nebo když stránka neběží na ostré adrese (třeba náhled v Claude)
