@@ -28,12 +28,14 @@ Pravidla krytu na prosinec:
 Okénko 2 se otevře o půlnoci. 🎄
 
 ## 2
-nadpis: Zahřej se, než zvedneš
+nadpis: Odtajněno: co skrývá Bunkr
 foto: fotky/02.jpg
 
-Venku mráz, tělo jak prkno? 🥶 Než sáhneš na činku, dej si 10 minut na kole nebo na pásu. Zahřátý sval zvedne víc a nebolí.
+Tyhle dveře nejsou kulisa. 🔒 Z jako zavřeno, O jako otevřeno. Pancéřové dveře krytu, který postavili v době studené války pro případ atomového útoku.
 
-Tip od Davida
+Za nimi jsou chodby a místnosti, které z vás ještě nikdo neviděl. Jednou vás tam pustíme.
+
+Kdy? To je zatím přísně tajné. 👀
 
 ## 3
 nadpis: Stroje pro děti
