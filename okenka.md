@@ -18,7 +18,7 @@ nadpis: Advent v Bunkru
 nadpis: Advent v Bunkru je tady
 foto: fotky/01.mp4
 
-Pravidla krytu na prosinec:
+Pravidla adventu v Bunkru:
 
 - každý den se otevře jedno okénko
 - dopředu se nekouká, dvířka jsou pancéřová 🔒
