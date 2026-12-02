@@ -33,9 +33,7 @@ foto: fotky/02-dvere.jpg
 
 Tyhle dveře nejsou kulisa. 🔒 Z jako zavřeno, O jako otevřeno. Pancéřové dveře krytu z doby studené války.
 
-Za nimi jsou chodby a místnosti, které z vás ještě nikdo neviděl. Jednou vás tam pustíme.
-
-Kdy? To je zatím přísně tajné. 👀
+Za nimi jsou chodby a místnosti, které z vás ještě nikdo neviděl. 👀
 
 ## 3
 nadpis: Tohle tu ještě nebylo
