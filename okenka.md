@@ -66,9 +66,9 @@ Stačí tenisky a chuť. 👟 A máš MultiSport? Platí i u nás.
 nadpis: Mikulášská nadílka
 foto: fotky/06-nadilka.jpg
 
-Byli jste letos hodní? 🎅 Prvních 15 z vás, kdo dneska přijde na trénink, dostane nadílku od Reva Sport: kalendář na rok 2027, kšiltovku a balení proteinu. 🎁
+Byli jste letos hodní, nebo spíš hříšní? 😈 Mikuláš to dneska neřeší.
 
-Hříšníci, co tu dlouho nebyli, dostanou taky. Ale čert si je zapíše. 😈
+Prvních 15 z vás, kdo dneska přijde na trénink, dostane nadílku od Reva Sport: kalendář na rok 2027, kšiltovku a balení proteinu. 🎁 Kdo dřív přijde, ten bere. 🎅
 
 Dnes máme otevřeno 9–12 a 17–20.
 
