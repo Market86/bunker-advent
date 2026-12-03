@@ -177,7 +177,7 @@ Na termín se zeptej na recepci.
 
 ## 18
 nadpis: Výzva: přiveď parťáka
-foto: fotky/18.jpg
+foto: fotky/18-partaci.jpg
 
 Ve dvou se líp dřepuje i hecuje. Vezmi kámoše nebo kámošku na trénink a pošli nám společnou fotku. 📸
 

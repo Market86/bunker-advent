@@ -24,7 +24,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 15 | Solárium | Obří číslo | ⏳ cena permanentky na solárium |
 | 16 | Jen dnes u Reva Sport | Trezor | ⏳ jednodenní akce + odkaz (jinak okénko vyměnit) · 📷 |
 | 17 | Masér se vrací | Morseovka | 📷 |
-| 18 | Výzva: přiveď parťáka (vstup zdarma) | Anketa | 📷 |
+| 18 | Výzva: přiveď parťáka (vstup zdarma) | Anketa | ✅ |
 | 19 | Anketa: kdy trénuješ | Obří číslo | ✅ grafika |
 | 20 | Proteinové kuličky (recept) | Přísně tajné | 📷 |
 | 21 | Mise: najdi Bunker | Radar | ✅ grafika |
