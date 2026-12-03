@@ -94,9 +94,9 @@ Koupíš je na recepci.
 nadpis: Výzva: plank
 foto: fotky/09-plank.mp4
 
-Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj: kdo vydrží aspoň dvě minuty?
+Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj: kdo vydrží déle?
 
-David to dal. Ondra… příště. 😄
+Oba dali přes dvě minuty, pak to Ondra pustil. David vyhrál. 😄
 
 Zvládneš to ty? ⏱️ Napiš nám svůj čas do zpráv. Nejlepší ukážeme ve story.
 
