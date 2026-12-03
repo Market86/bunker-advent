@@ -127,14 +127,17 @@ Volné stroje a žádné čekání jsou bonus. 🔥
 nadpis: Co se děje v sále
 foto: fotky/13.jpg, fotky/13b.jpg, fotky/13c.jpg
 zona: zluta
+odkaz: https://www.instagram.com/dana.spurna | Dana na Instagramu
 
-Kromě činkárny máme i sál 90 m² s vlastní šatnou. Co tu můžeš zažít:
+Kromě činkárny máme i sál 90 m² s vlastní šatnou. A děje se tam toho hodně:
 
-- bachata 💃
-- karate 🥋
-- tance
+- 💃 Lady styling Bachata & Salsa s Danou Spurnou, každé pondělí (začátečnice 17:00, pokročilé 18:15)
+- 🥋 karate
+- 🕺 tance s taneční školou M-Plus
 
-Vedeš lekce a hledáš prostor? Dopoledne je sál volný, ozvi se nám.
+Chcete si to zkusit? Ozvěte se přímo lektorům, nováčky rádi uvidí. 👋
+
+Vedete lekce a hledáte prostor? Dopoledne je sál volný, napište nám.
 
 ## 14
 nadpis: Hádej Davidův rekord
@@ -208,7 +211,7 @@ Všechno smíchej, vytvaruj kuličky, obal je v kokosu a dej na hodinu do lednic
 
 ## 21
 nadpis: Mise: najdi Bunker
-foto: fotky/21-mise2.jpg
+foto: fotky/21-mise3.jpg
 
 Najít nás je tvůj první trénink. 😄 Tady je tajná mapa:
 
