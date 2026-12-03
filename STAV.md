@@ -25,11 +25,11 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 16 | Jen dnes u Reva Sport | Trezor | ⏳ jednodenní akce + odkaz (jinak okénko vyměnit) · 📷 |
 | 17 | Masér se vrací | Morseovka | 📷 |
 | 18 | Výzva: přiveď parťáka (vstup zdarma) | Anketa | 📷 |
-| 19 | Anketa: kdy trénuješ | Obří číslo | 📷 |
+| 19 | Anketa: kdy trénuješ | Obří číslo | ✅ grafika |
 | 20 | Proteinové kuličky (recept) | Přísně tajné | 📷 |
-| 21 | Mise: najdi Bunker | Radar | 📷 vchod a dveře |
-| 22 | Pořád stihneš (permanentka) | Trezor | 📷 |
-| 23 | Poslední trénink před Vánoci + otevírací doba | Anketa | 📷 |
+| 21 | Mise: najdi Bunker | Radar | ✅ grafika |
+| 22 | Panika z novoročních předsevzetí? (upoutávka na lednovou výzvu) | Trezor | ✅ |
+| 23 | Poslední trénink před Vánoci + otevírací doba (grafika) | Anketa | ✅ |
 | 24 | Finále, poděkování a přání | Páka Z → O | 📷 |
 
 ## Před spuštěním

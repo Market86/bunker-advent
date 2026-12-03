@@ -208,7 +208,7 @@ Všechno smíchej, vytvaruj kuličky, obal je v kokosu a dej na hodinu do lednic
 
 ## 21
 nadpis: Mise: najdi Bunker
-foto: fotky/21.jpg
+foto: fotky/21-mise.jpg
 
 Najít nás je tvůj první trénink. 😄 Tady je tajná mapa:
 
@@ -220,27 +220,20 @@ Najít nás je tvůj první trénink. 😄 Tady je tajná mapa:
 Mise splněna? Vyfoť se u našich dveří a označ nás. 📍
 
 ## 22
-nadpis: Pořád stihneš
-foto: fotky/22.jpg
+nadpis: Panika z novoročních předsevzetí?
+foto: fotky/22-vyzva.jpg
 
-Dárek pořád nemáš? V klidu. 🎁 Dárkový poukaz do Bunkru nebo permanentka se vejde pod každý stromeček.
+Klid. Máme pro vás plán. 💪
 
-Stav se pro ně na recepci.
+Po Novém roce spouštíme v Bunkru výzvu, do které se zapojí každý, i bez permanentky. Víc prozradíme po Vánocích. 👀
 
 ## 23
 nadpis: Poslední trénink před Vánoci
-foto: fotky/23-svatky.jpg
+foto: fotky/23-svatky2.jpg
 
 Dneska je poslední šance dát si trénink před Vánoci. 💪 Ať se cukroví lépe vejde. 😉
 
-Přes svátky máme otevřeno takhle:
-
-- 24. 12. 9–12
-- 25. a 26. 12. zavřeno
-- 27.–30. 12. normálně
-- 31. 12. 9–18
-- 1. 1. zavřeno
-- od 2. 1. zase normálně
+Jak máme otevřeno přes svátky, najdete na obrázku. Uložte si ho, ať nestojíte před zavřenými dveřmi. 🎄
 
 ## 24
 nadpis: Je to tady
