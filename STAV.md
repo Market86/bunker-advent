@@ -18,7 +18,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 9 | Výzva: plank | Anketa | ⏳ časy Davida a Ondry · 📷 |
 | 10 | Holky, tohle je i vaše železo (dámská šatna) | Přísně tajné | 📷 |
 | 11 | Proteinové nealko prosecco (od 21. 12.) | Obří číslo | 📷 |
-| 12 | Sobota večer | Morseovka | ✅ |
+| 12 | Sobotní večer hraje podle vás (písničky od lidí) | Morseovka | ✅ obsluha musí večer pouštět přání |
 | 13 | Co se děje v sále (bachata, karate, tance) | Přísně tajné | ✅ |
 | 14 | Hádej Davidův rekord (bench) | Anketa | ⏳ kg + 2 špatné možnosti do ankety · 📷 |
 | 15 | Solárium | Obří číslo | ⏳ cena permanentky na solárium |
@@ -29,7 +29,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 20 | Proteinové kuličky (recept) | Přísně tajné | 📷 |
 | 21 | Mise: najdi Bunker | Radar | 📷 vchod a dveře |
 | 22 | Pořád stihneš (permanentka) | Trezor | 📷 |
-| 23 | Poslední trénink před Vánoci + otevírací doba | Anketa | ⏳ jaký dárek · 📷 |
+| 23 | Poslední trénink před Vánoci + otevírací doba | Anketa | 📷 |
 | 24 | Finále, poděkování a přání | Páka Z → O | 📷 |
 
 ## Před spuštěním

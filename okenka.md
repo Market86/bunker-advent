@@ -115,12 +115,12 @@ Věděli jste, že na baru máme proteinové nealko prosecco? 🥂 Bublinky, sv�
 Přiťukneme si v Bunkru!
 
 ## 12
-nadpis: Sobota večer
-foto: fotky/12.jpg
+nadpis: Sobotní večer hraje podle vás
+foto: fotky/12-hudba.mp4
 
-Dneska máme otevřeno 17–20. Volné stroje, klid, žádné čekání.
+Dneska 17–20 pouštíme v Bunkru vaši hudbu. 🎧 Napište nám do zpráv nebo do komentářů písničku, při které nejlíp makáte, a večer ji zahrajeme.
 
-Odmakej a večer si užij s čistým svědomím. 🔥
+Volné stroje a žádné čekání jsou bonus. 🔥
 
 ## 13
 nadpis: Co se děje v sále
@@ -230,9 +230,7 @@ Stav se pro ně na recepci.
 nadpis: Poslední trénink před Vánoci
 foto: fotky/23.jpg
 
-Kdo dneska dorazí na trénink, dostane od nás dárek pod stromeček: [dárek]. 🎁
-
-Ať se cukroví lépe vejde. 😉
+Dneska je poslední šance dát si trénink před Vánoci. 💪 Ať se cukroví lépe vejde. 😉
 
 Přes svátky máme otevřeno takhle:
 
