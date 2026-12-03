@@ -432,3 +432,6 @@ main { max-width: 1080px; margin: 0 auto; padding: 36px var(--okraj) 56px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.okno__zvuk { position: absolute; right: 10px; bottom: 10px; z-index: 2; padding: 8px 12px; border: 0; background: rgba(26,27,29,.85); color: #F2F2F0; font: 600 15px/1 "Barlow Condensed", sans-serif; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
+.okno__zvuk:hover { background: #CC0077; }

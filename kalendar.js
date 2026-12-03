@@ -66,12 +66,12 @@
     md.replace(/\r/g, "").split("\n").forEach(function (radek) {
       var h = radek.match(/^##\s+(.+?)\s*$/);
       if (h) {
-        aktualni = { nadpis: "", foto: "", odkazy: [], zona: "", radky: [] };
+        aktualni = { nadpis: "", foto: "", odkazy: [], zona: "", zvuk: "", radky: [] };
         bloky[h[1].toLowerCase()] = aktualni;
         return;
       }
       if (!aktualni) return;
-      var p = radek.match(/^(nadpis|foto|odkaz|zona):\s*(.*)$/i);
+      var p = radek.match(/^(nadpis|foto|odkaz|zona|zvuk):\s*(.*)$/i);
       if (p && aktualni.radky.join("").trim() === "") {
         if (p[1].toLowerCase() === "odkaz") aktualni.odkazy.push(p[2].trim());
         else aktualni[p[1].toLowerCase()] = p[2].trim();
@@ -366,6 +366,18 @@
       obrazky.push(img);
     });
     if (!cesty.length) foto.appendChild(nahradni);
+    // video se zvukem: tlačítko pro zapnutí zvuku (prohlížeče zvuk samy nepustí)
+    var video = foto.querySelector("video");
+    if (video && /^ano$/i.test((data.zvuk || "").trim())) {
+      var repro = el("button", "okno__zvuk", "Zapnout zvuk");
+      repro.type = "button";
+      repro.addEventListener("click", function () {
+        video.muted = !video.muted;
+        if (!video.muted) { video.currentTime = 0; video.play(); }
+        repro.textContent = video.muted ? "Zapnout zvuk" : "Vypnout zvuk";
+      });
+      foto.appendChild(repro);
+    }
     // víc fotek: pomalu se prolínají
     var poradi = 0;
     prolinani = setInterval(function () {

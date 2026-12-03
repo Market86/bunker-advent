@@ -117,6 +117,7 @@ Přiťukneme si v Bunkru!
 ## 12
 nadpis: Sobotní večer hraje podle vás
 foto: fotky/12-hudba.mp4
+zvuk: ano
 
 Dneska 17–20 pouštíme v Bunkru vaši hudbu. 🎧 Napište nám do zpráv nebo do komentářů písničku, při které nejlíp makáte, a večer ji zahrajeme.
 
@@ -184,7 +185,7 @@ Odměna? Tvůj parťák má dneska vstup zdarma. 🎁
 
 ## 19
 nadpis: Ranní ptáče, nebo noční sova?
-foto: fotky/19.jpg
+foto: fotky/19-kdy.jpg
 odkaz: https://www.instagram.com/bunker_timpo | Instagram
 odkaz: https://www.facebook.com/bunkertimpo | Facebook
 
@@ -228,7 +229,7 @@ Stav se pro ně na recepci.
 
 ## 23
 nadpis: Poslední trénink před Vánoci
-foto: fotky/23.jpg
+foto: fotky/23-svatky.jpg
 
 Dneska je poslední šance dát si trénink před Vánoci. 💪 Ať se cukroví lépe vejde. 😉
 
