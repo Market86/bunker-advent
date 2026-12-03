@@ -64,9 +64,9 @@ Stačí tenisky a chuť. 👟 A máš MultiSport? Platí i u nás.
 
 ## 6
 nadpis: Mikulášská nadílka
-foto: fotky/06-mikulas.mp4
+foto: fotky/06-nadilka.jpg
 
-Byli jste letos hodní? 🎅 Kdo dneska přijde na trénink, dostane od nás na baru protein zdarma.
+Byli jste letos hodní? 🎅 Prvních 15 z vás, kdo dneska přijde na trénink, dostane nadílku od Reva Sport: kalendář na rok 2027, kšiltovku a balení proteinu. 🎁
 
 Hříšníci, co tu dlouho nebyli, dostanou taky. Ale čert si je zapíše. 😈
 

@@ -11,8 +11,8 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 2 | Odtajněno: co skrývá Bunkr (pancéřové dveře) | Přísně tajné („Co Bunkr skrývá?“) | ✅ |
 | 3 | Stroje pro děti | Obří číslo | ✅ |
 | 4 | Výzva: 24 kliků | Morseovka | ✅ |
-| 5 | Přijď nalehko (voda, ručník, skříňka) | Anketa | 📷 |
-| 6 | Mikulášská nadílka | Páka Z → O | ⏳ co bude nadílka · 📷 |
+| 5 |Přijď nalehko (voda, ručník, skříňka) | Anketa | ✅ |
+| 6 | Mikulášská nadílka (prvních 15: kalendář, kšiltovka, protein od Reva Sport) | Mikulášův seznam | ✅ |
 | 7 | Seznamte se: paní Alena (fotka na kole) | Radar | ⏳ souhlas paní Aleny se jménem |
 | 8 | Dárek pod stromeček (dárkový poukaz) | Trezor | 📷 obálka s poukazem |
 | 9 | Výzva: plank | Anketa | ⏳ časy Davida a Ondry · 📷 |
