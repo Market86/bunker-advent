@@ -141,7 +141,7 @@ Vedete lekce a hledáte prostor? Dopoledne je sál volný, napište nám.
 
 ## 14
 nadpis: Hádej Davidův rekord
-foto: fotky/14.jpg
+foto: fotky/14-david.mp4
 
 Kolik zvedne náš trenér David na tlaku na ramena na stroji? Ve story jste tipovali… 🤔
 

@@ -20,7 +20,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 11 | Proteinové nealko prosecco (od 21. 12.) | Obří číslo | 📷 |
 | 12 | Sobotní večer hraje podle vás (písničky od lidí) | Morseovka | ✅ obsluha musí večer pouštět přání |
 | 13 | Co se děje v sále (bachata, karate, tance) | Přísně tajné | ✅ |
-| 14 | Hádej Davidův rekord (bench) | Anketa | ⏳ kg + 2 špatné možnosti do ankety · 📷 |
+| 14 | Hádej Davidův rekord (tlak na ramena, 120 kg 20×) | Anketa | ✅ video |
 | 15 | Solárium | Obří číslo | ⏳ cena permanentky na solárium |
 | 16 | Jen dnes u Reva Sport | Trezor | ⏳ jednodenní akce + odkaz (jinak okénko vyměnit) · 📷 |
 | 17 | Masér se vrací | Morseovka | 📷 |
