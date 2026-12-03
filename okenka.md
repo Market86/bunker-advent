@@ -185,7 +185,7 @@ Odměna? Tvůj parťák má dneska vstup zdarma. 🎁
 
 ## 19
 nadpis: Ranní ptáče, nebo noční sova?
-foto: fotky/19-kdy.jpg
+foto: fotky/19-kdy2.jpg
 odkaz: https://www.instagram.com/bunker_timpo | Instagram
 odkaz: https://www.facebook.com/bunkertimpo | Facebook
 
@@ -208,7 +208,7 @@ Všechno smíchej, vytvaruj kuličky, obal je v kokosu a dej na hodinu do lednic
 
 ## 21
 nadpis: Mise: najdi Bunker
-foto: fotky/21-mise.jpg
+foto: fotky/21-mise2.jpg
 
 Najít nás je tvůj první trénink. 😄 Tady je tajná mapa:
 
