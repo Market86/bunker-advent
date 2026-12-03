@@ -94,12 +94,11 @@ Koupíš je na recepci.
 nadpis: Výzva: plank
 foto: fotky/09.mp4
 
-Lokty pod ramena, tělo rovně a drž. Kluci z Bunkru to zkusili za tebe:
+Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj: kdo vydrží aspoň dvě minuty?
 
-- David: [čas]
-- Ondra: [čas]
+David to dal. Ondra… příště. 😄
 
-Dáš víc? ⏱️ Napiš nám svůj čas do zpráv. Nejlepší ukážeme ve story.
+Zvládneš to ty? ⏱️ Napiš nám svůj čas do zpráv. Nejlepší ukážeme ve story.
 
 ## 10
 nadpis: Holky, tohle je i vaše železo
