@@ -82,7 +82,7 @@ Paní Alena k nám chodí pravidelně a má jasno: každý trénink začíná na
 
 ## 8
 nadpis: Dárek pod stromeček
-foto: fotky/08-obalky.jpg
+foto: fotky/08-obalky2.jpg
 
 Zase ponožky? 🧦 Letos daruj dárkový poukaz do Bunkru v hodnotě od 500 do 10 000 Kč, nebo rovnou permanentku.
 
