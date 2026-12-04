@@ -95,11 +95,9 @@ nadpis: Výzva: plank
 foto: fotky/09-plank5.mp4
 zvuk: ano
 
-Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj: kdo vydrží déle?
+Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj v planku. Kdo vydrží déle? Zapni si zvuk a mrkni až do konce videa. 😄
 
-Oba dali přes dvě minuty, pak to Ondra pustil. David vyhrál a ještě v plánku stihl objednat věneček. 😄 Ondra to vzal sportovně a předvedl aspoň kotrmelec.
-
-Zvládneš to ty? ⏱️ Napiš nám svůj čas do zpráv. Nejlepší ukážeme ve story.
+Zvládneš to i ty? ⏱️ Napiš nám svůj čas do zpráv. Nejlepší ukážeme ve story.
 
 ## 10
 nadpis: Holky, tohle je i vaše železo
