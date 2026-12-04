@@ -371,12 +371,21 @@
     if (video && /^ano$/i.test((data.zvuk || "").trim())) {
       var repro = el("button", "okno__zvuk", "Zapnout zvuk");
       repro.type = "button";
+      var popisek = function () { repro.textContent = video.muted ? "Zapnout zvuk" : "Vypnout zvuk"; };
       repro.addEventListener("click", function () {
         video.muted = !video.muted;
         if (!video.muted) { video.currentTime = 0; video.play(); }
-        repro.textContent = video.muted ? "Zapnout zvuk" : "Vypnout zvuk";
+        popisek();
       });
       foto.appendChild(repro);
+      // zkusí pustit video rovnou se zvukem (okénko se otevírá kliknutím);
+      // když to prohlížeč nedovolí, hraje potichu a zvuk zapne tlačítko
+      video.muted = false;
+      var hraje = video.play();
+      if (hraje && hraje.catch) {
+        hraje.catch(function () { video.muted = true; video.play(); popisek(); });
+      }
+      popisek();
     }
     // víc fotek: pomalu se prolínají
     var poradi = 0;
@@ -409,8 +418,13 @@
   }
 
   var prolinani;
+  function ztlumVidea() {
+    var v = document.querySelectorAll("#okno-foto video");
+    for (var i = 0; i < v.length; i++) { v[i].pause(); v[i].muted = true; }
+  }
   function zavri() {
     clearInterval(prolinani);
+    ztlumVidea();
     var okno = document.getElementById("okno");
     if (typeof okno.close === "function") okno.close(); else okno.removeAttribute("open");
   }
@@ -492,6 +506,7 @@
   }
 
   document.getElementById("okno-zavrit").addEventListener("click", zavri);
+  document.getElementById("okno").addEventListener("close", ztlumVidea);
   document.getElementById("okno-sdilet").addEventListener("click", sdilej);
   nastavZvuk();
   document.getElementById("okno").addEventListener("click", function (e) {
