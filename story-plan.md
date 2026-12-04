@@ -9,8 +9,8 @@ Ankety: hlasovací pult s tlačítky A/B/C, nálepku Anketa přidáš pod nápis
 | 2. 12. | Přísně tajné | Co Bunkr skrývá? |
 | 3. 12. | Sprej přes šablonu | Tohle tu ještě nebylo. Poznáš, co to je? |
 | 4. 12. | Morseovka (KLIKY) | Chceš se zahřát? |
-| 5. 12. | Anketa (pult) | Co nejčastěji zapomeneš doma? Ručník / Pití / Visací zámek |
-| 6. 12. | Mikulášův seznam | Hodní ☑ Hříšníci ☑ – Co nadělí? |
+| 5. 12. | Mikulášův seznam | Hodní ☑ Hříšníci ☑ – Co nadělí? |
+| 6. 12. | Anketa (pult) | Co nejčastěji zapomeneš doma? Ručník / Pití / Visací zámek |
 | 7. 12. | Radar | Jste tady noví? Máme vás na radaru. |
 | 8. 12. | Trezor 08.12 | Ponožky? Zase? |
 | 9. 12. | Anketa (pult) | Kdo vydrží déle? David / Ondra |

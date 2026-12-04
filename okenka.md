@@ -55,14 +55,6 @@ odkaz: https://www.facebook.com/bunkertimpo | Facebook
 Natočíš to? Označ nás na Instagramu (@bunker_timpo) nebo na Facebooku (Bunker Timpo) a sdílíme tě. 💪
 
 ## 5
-nadpis: Nic z toho nepotřebuješ
-foto: fotky/05.jpg
-
-Ručník ti půjčíme a pití máme pro všechny zdarma. 💧 Visací zámek klidně nech doma, ke skříňce u nás dostaneš klíček. 🔑
-
-Stačí tenisky a chuť. 👟 A máš MultiSport? Platí i u nás.
-
-## 6
 nadpis: Mikulášská nadílka
 foto: fotky/06-nadilka.jpg
 
@@ -71,6 +63,14 @@ Byli jste letos hodní, nebo spíš hříšní? 😈 Mikuláš to dneska neřeš
 Prvních 15 z vás, kdo dneska přijde na trénink, dostane nadílku od Reva Sport: kalendář na rok 2027, kšiltovku a balení proteinu. 🎁 Kdo dřív přijde, ten bere. 🎅
 
 Dnes máme otevřeno 9–12 a 17–20.
+
+## 6
+nadpis: Nic z toho nepotřebuješ
+foto: fotky/05.jpg
+
+Ručník ti půjčíme a pití máme pro všechny zdarma. 💧 Visací zámek klidně nech doma, ke skříňce u nás dostaneš klíček. 🔑
+
+Stačí tenisky a chuť. 👟 A máš MultiSport? Platí i u nás.
 
 ## 7
 nadpis: Nevíte si rady se stroji?
