@@ -15,7 +15,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 6 | Mikulášská nadílka (prvních 15: kalendář, kšiltovka, protein od Reva Sport) | Mikulášův seznam | ✅ |
 | 7 | Seznamte se: paní Alena (fotka na kole) | Radar | ⏳ souhlas paní Aleny se jménem |
 | 8 | Dárek pod stromeček (dárkový poukaz) | Trezor | 📷 obálka s poukazem |
-| 9 | Výzva: plank | Anketa | ⏳ časy Davida a Ondry · 📷 |
+| 9 | Výzva: plank (video s hudbou, + reel 10. 12.) | Anketa | ✅ |
 | 10 | Holky, tohle je i vaše železo (dámská šatna) | Přísně tajné | 📷 |
 | 11 | Proteinové nealko prosecco (od 21. 12.) | Obří číslo | 📷 |
 | 12 | Sobotní večer hraje podle vás (písničky od lidí) | Morseovka | ✅ obsluha musí večer pouštět přání |
@@ -23,7 +23,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 14 | Hádej Davidův rekord (tlak na ramena, 120 kg 20×) | Anketa | ✅ video |
 | 15 | Solárium | Obří číslo | ⏳ cena permanentky na solárium |
 | 16 | Jen dnes u Reva Sport | Trezor | ⏳ jednodenní akce + odkaz (jinak okénko vyměnit) · 📷 |
-| 17 | Masér se vrací | Morseovka | 📷 |
+| 17 | Masér se vrací (fotka masérny) | Morseovka | ✅ |
 | 18 | Výzva: přiveď parťáka (vstup zdarma) | Anketa | ✅ |
 | 19 | Anketa: kdy trénuješ | Obří číslo | ✅ grafika |
 | 20 | Proteinové kuličky (recept) | Přísně tajné | 📷 |
