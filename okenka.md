@@ -92,12 +92,12 @@ Koupíš je na recepci.
 
 ## 9
 nadpis: Výzva: plank
-foto: fotky/09-plank5.mp4
+foto: fotky/09-plank6.mp4
 zvuk: ano
 
 Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj v planku. Kdo vydrží déle? Mrkni až do konce videa – a se zvukem! 🔊😄
 
-Zvládneš to i ty? ⏱️ Napiš nám svůj čas do zpráv. Nejlepší ukážeme ve story.
+Zvládneš to i ty? ⏱️ Natoč svůj plank, dej ho do story a označ nás. Nejlepší sdílíme.
 
 ## 10
 nadpis: Holky, tohle je i vaše železo
