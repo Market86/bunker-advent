@@ -92,7 +92,7 @@ Koupíš je na recepci.
 
 ## 9
 nadpis: Výzva: plank
-foto: fotky/09-plank2.mp4
+foto: fotky/09-plank3.mp4
 
 Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj: kdo vydrží déle?
 
