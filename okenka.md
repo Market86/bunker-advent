@@ -97,7 +97,7 @@ zvuk: ano
 
 Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj: kdo vydrží déle?
 
-Oba dali přes dvě minuty, pak to Ondra pustil. David vyhrál. 😄
+Oba dali přes dvě minuty, pak to Ondra pustil. David vyhrál a ještě v plánku stihl objednat věneček. 😄 Ondra to vzal sportovně a předvedl aspoň kotrmelec.
 
 Zvládneš to ty? ⏱️ Napiš nám svůj čas do zpráv. Nejlepší ukážeme ve story.
 
