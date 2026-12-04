@@ -92,7 +92,7 @@ Koupíš je na recepci.
 
 ## 9
 nadpis: Výzva: plank
-foto: fotky/09-plank6.mp4
+foto: fotky/09-plank7.mp4
 zvuk: ano
 
 Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj v planku. Kdo vydrží déle? Mrkni až do konce videa – a se zvukem! 🔊😄
@@ -171,7 +171,7 @@ A s permanentkou Bunkru máš u Reva Sport lepší ceny i po zbytek roku.
 
 ## 17
 nadpis: Masér je zpátky
-foto: fotky/17.jpg
+foto: fotky/17-maserna.jpg
 zona: zluta
 
 Věděli jste, že v Bunkru máme zase maséra? 💆 Po těžkém tréninku si necháš promnout záda.
