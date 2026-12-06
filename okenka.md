@@ -65,12 +65,12 @@ Prvních 15 z vás, kdo dneska přijde na trénink, dostane nadílku od Reva Spo
 Dnes máme otevřeno 9–12 a 17–20.
 
 ## 6
-nadpis: Nic z toho nepotřebuješ
+nadpis: Co s sebou do Bunkru?
 foto: fotky/05.jpg
 
-Ručník ti půjčíme a pití máme pro všechny zdarma. 💧 Visací zámek klidně nech doma, ke skříňce u nás dostaneš klíček. 🔑
+Stačí tenisky a chuť. 👟 Ručník ti půjčíme a pití máme pro všechny zdarma. 💧 Visací zámek klidně nech doma, ke skříňce u nás dostaneš klíček. 🔑
 
-Stačí tenisky a chuť. 👟 A máš MultiSport? Platí i u nás.
+A máš MultiSport? Platí i u nás.
 
 ## 7
 nadpis: Nevíte si rady se stroji?
