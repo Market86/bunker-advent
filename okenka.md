@@ -73,10 +73,10 @@ Stačí tenisky a chuť. 👟 Ručník ti půjčíme a pití máme pro všechny 
 A máš MultiSport? Platí i u nás.
 
 ## 7
-nadpis: Na zdraví i na svaly
+nadpis: Na zdraví!
 foto: fotky/07-prosecco.jpg
 
-Věděli jste, že na baru máme proteinové nealko prosecco? 🥂 Bublinky, sváteční nálada a k tomu bílkoviny.
+Věděli jste, že na baru máme nealko prosecco? 🥂 Bublinky a sváteční nálada, a po tréninku můžete klidně řídit domů. 🚗
 
 Přiťukneme si v Bunkru!
 
