@@ -13,11 +13,11 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 4 | Výzva: 24 kliků | Morseovka | ✅ |
 | 5 | Mikulášská nadílka (prvních 15: kalendář, kšiltovka, protein od Reva Sport) | Mikulášův seznam | ✅ |
 | 6 | Přijď nalehko (voda, ručník, skříňka) | Anketa | ✅ |
-| 7 | Seznamte se: paní Alena (fotka na kole) | Radar | ⏳ souhlas paní Aleny se jménem |
+| 7 | Nealko prosecco (fotka u stromečku) | Obří číslo (sprej) | ✅ |
 | 8 | Dárek pod stromeček (dárkový poukaz) | Trezor | 📷 obálka s poukazem |
 | 9 | Výzva: plank (video s hudbou, + reel 10. 12.) | Anketa | ✅ |
 | 10 | Holky, tohle je i vaše železo (dámská šatna) | Přísně tajné | 📷 |
-| 11 | Proteinové nealko prosecco (od 21. 12.) | Obří číslo | 📷 |
+| 11 | Seznamte se: paní Alena (fotka na kole) | Radar | ⏳ souhlas paní Aleny se jménem |
 | 12 | Sobotní večer hraje podle vás (písničky od lidí) | Morseovka | ✅ obsluha musí večer pouštět přání |
 | 13 | Co se děje v sále (bachata, karate, tance) | Přísně tajné | ✅ |
 | 14 | Hádej Davidův rekord (tlak na ramena, 120 kg 20×) | Anketa | ✅ video |

@@ -73,12 +73,12 @@ Stačí tenisky a chuť. 👟 Ručník ti půjčíme a pití máme pro všechny 
 A máš MultiSport? Platí i u nás.
 
 ## 7
-nadpis: Nevíte si rady se stroji?
-foto: fotky/07-alena.jpg
+nadpis: Na zdraví i na svaly
+foto: fotky/07-prosecco.jpg
 
-Stačí se zeptat, v Bunkru vám rádi poradíme. 💪 Všichni jsme jednou začínali. 👋
+Věděli jste, že na baru máme proteinové nealko prosecco? 🥂 Bublinky, sváteční nálada a k tomu bílkoviny.
 
-Paní Alena k nám chodí pravidelně a má jasno: každý trénink začíná na kole. 🚲 A má pravdu. V zimě se nezapomeňte pořádně rozehřát, pár minut na kole nebo na pásu a tělo vám poděkuje. ❄️
+Přiťukneme si v Bunkru!
 
 ## 8
 nadpis: Dárek pod stromeček
@@ -106,12 +106,12 @@ foto: fotky/10.jpg
 Vlastní dámská šatna, žehlička na vlasy a zrcadlo, kde se v klidu upravíte. Z tréninku rovnou do práce nebo na rande. 💅
 
 ## 11
-nadpis: Na zdraví i na svaly
-foto: fotky/11.jpg
+nadpis: Nevíte si rady se stroji?
+foto: fotky/07-alena.jpg
 
-Věděli jste, že na baru máme proteinové nealko prosecco? 🥂 Bublinky, sváteční nálada a k tomu bílkoviny.
+Stačí se zeptat, v Bunkru vám rádi poradíme. 💪 Všichni jsme jednou začínali. 👋
 
-Přiťukneme si v Bunkru!
+Paní Alena k nám chodí pravidelně a má jasno: každý trénink začíná na kole. 🚲 A má pravdu. V zimě se nezapomeňte pořádně rozehřát, pár minut na kole nebo na pásu a tělo vám poděkuje. ❄️
 
 ## 12
 nadpis: Sobotní večer hraje podle vás

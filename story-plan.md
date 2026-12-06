@@ -11,11 +11,11 @@ Ankety: hlasovací pult s tlačítky A/B/C, nálepku Anketa přidáš pod nápis
 | 4. 12. | Morseovka (KLIKY) | Chceš se zahřát? |
 | 5. 12. | Mikulášův seznam | Hodní ☑ Hříšníci ☑ – Co nadělí? |
 | 6. 12. | Tipovačka (pult, bez nálepky) | Co s sebou do Bunkru? Ručník / Pití / Visací zámek – odpověď v okénku 6 |
-| 7. 12. | Radar | Jste tady noví? Máme vás na radaru. |
+| 7. 12. | Sprej přes šablonu | Bublinky? V Bunkru? Že by… |
 | 8. 12. | Trezor 08.12 | Ponožky? Zase? |
 | 9. 12. | Anketa (pult) | Kdo vydrží déle? David / Ondra |
 | 10. 12. | Přísně tajné | Dnešní okénko je pro holky. Kluci, nečtěte. |
-| 11. 12. | Sprej přes šablonu | Bublinky? V Bunkru? Že by… |
+| 11. 12. | Radar | Jste tady noví? Máme vás na radaru. |
 | 12. 12. | Morseovka (SOBOTA) | Kde je v sobotu večer nejlíp? Nápověda: pod zemí. |
 | 13. 12. | Přísně tajné | Za zdí činkárny se děje něco úplně jiného. |
 | 14. 12. | Anketa (pult) | Kolik zvedne David na ramena (stroj)? 80 / 100 / 120 kg (správně 120 kg, 20×) |
