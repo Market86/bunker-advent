@@ -100,18 +100,18 @@ Lokty pod ramena, tělo rovně a drž. 💪 David s Ondrou si dali souboj v plan
 Zvládneš to i ty? ⏱️ Natoč svůj plank, dej ho do story a označ nás. Nejlepší sdílíme.
 
 ## 10
-nadpis: Holky, tohle je i vaše železo
-foto: fotky/10.jpg
-
-Vlastní dámská šatna, žehlička na vlasy a zrcadlo, kde se v klidu upravíte. Z tréninku rovnou do práce nebo na rande. 💅
-
-## 11
 nadpis: Nevíte si rady se stroji?
 foto: fotky/07-alena.jpg
 
 Stačí se zeptat, v Bunkru vám rádi poradíme. 💪 Všichni jsme jednou začínali. 👋
 
 Paní Alena k nám chodí pravidelně a má jasno: každý trénink začíná na kole. 🚲 A má pravdu. V zimě se nezapomeňte pořádně rozehřát, pár minut na kole nebo na pásu a tělo vám poděkuje. ❄️
+
+## 11
+nadpis: Holky, tohle je i vaše železo
+foto: fotky/10.jpg
+
+Vlastní dámská šatna, žehlička na vlasy a zrcadlo, kde se v klidu upravíte. Z tréninku rovnou do práce nebo na rande. 💅
 
 ## 12
 nadpis: Sobotní večer hraje podle vás
