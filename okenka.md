@@ -108,10 +108,19 @@ Stačí se zeptat, v Bunkru vám rádi poradíme. 💪 Všichni jsme jednou zač
 Paní Alena k nám chodí pravidelně a má jasno: každý trénink začíná na kole. 🚲 A má pravdu. V zimě se nezapomeňte pořádně rozehřát, pár minut na kole nebo na pásu a tělo vám poděkuje. ❄️
 
 ## 11
-nadpis: Holky, tohle je i vaše železo
-foto: fotky/10.jpg
+nadpis: Nepsaná pravidla Bunkru
+foto: fotky/11-pravidla.jpg
 
-Vlastní dámská šatna, žehlička na vlasy a zrcadlo, kde se v klidu upravíte. Z tréninku rovnou do práce nebo na rande. 💅
+Pár nepsaných pravidel, díky kterým se v Bunkru trénuje líp všem. 😄
+
+- kotouče po tréninku zpátky na stojan, ať je nikdo nehledá po celém krytu 🏋️
+- vrácená činka = plus jedna do vánočního karma 🎄
+- ručník na lavičku, ať se na ní i další cítí jako doma 💧
+- mezi sériemi klidně pokecej, stroj se ale střídá 🔄
+- hlasitý výdech při mrtvém tahu je povolený, ba přímo vítaný 💪
+- kdo neví, ptá se. Kdo ví, poradí. 👋
+
+Díky, že s námi držíte Bunkr v kondici!
 
 ## 12
 nadpis: Sobotní večer hraje podle vás

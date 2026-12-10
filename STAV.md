@@ -17,7 +17,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 8 | Dárek pod stromeček (dárkový poukaz) | Trezor | 📷 obálka s poukazem |
 | 9 | Výzva: plank (video s hudbou, + reel 10. 12.) | Anketa | ✅ |
 | 10 | Seznamte se: paní Alena (fotka na kole) | Radar | ✅ |
-| 11 | Holky, tohle je i vaše železo (dámská šatna) | Přísně tajné | 📷 |
+| 11 | Nepsaná pravidla Bunkru (grafika) | Přísně tajné | ✅ |
 | 12 | Sobotní večer hraje podle vás (písničky od lidí) | Morseovka | ✅ obsluha musí večer pouštět přání |
 | 13 | Co se děje v sále (bachata, karate, tance) | Přísně tajné | ✅ |
 | 14 | Hádej Davidův rekord (tlak na ramena, 120 kg 20×) | Anketa | ✅ video |
