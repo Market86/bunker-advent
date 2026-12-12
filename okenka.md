@@ -133,7 +133,7 @@ Volné stroje a žádné čekání jsou bonus. 🔥
 
 ## 13
 nadpis: Co se děje v sále
-foto: fotky/13.jpg, fotky/13b.jpg, fotky/13c.jpg, fotky/13d.jpg
+foto: fotky/13c.jpg, fotky/13b.jpg, fotky/13d.jpg
 zona: zluta
 odkaz: https://www.facebook.com/dana.spurna.92 | Dana · Facebook
 odkaz: https://www.instagram.com/dana.spurna | Dana · Instagram
@@ -150,7 +150,7 @@ Kromě činkárny máme i sál 90 m² s vlastní šatnou. A děje se tam toho ho
 
 Chcete si to zkusit? Ozvěte se přímo lektorům, nováčky rádi uvidí. 👋
 
-Vedete lekce a hledáte prostor? Dopoledne je sál volný, napište nám.
+Vedete lekce a hledáte prostor? Napište nám na bunkertimpo@gmail.com nebo do zpráv na Facebooku či Instagramu a termín spolu domluvíme.
 
 ## 14
 nadpis: Hádej Davidův rekord
