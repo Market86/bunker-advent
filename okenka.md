@@ -133,15 +133,20 @@ Volné stroje a žádné čekání jsou bonus. 🔥
 
 ## 13
 nadpis: Co se děje v sále
-foto: fotky/13.jpg, fotky/13b.jpg, fotky/13c.jpg
+foto: fotky/13.jpg, fotky/13b.jpg, fotky/13c.jpg, fotky/13d.jpg
 zona: zluta
-odkaz: https://www.instagram.com/dana.spurna | Dana na Instagramu
+odkaz: https://www.facebook.com/dana.spurna.92 | Dana · Facebook
+odkaz: https://www.instagram.com/dana.spurna | Dana · Instagram
+odkaz: https://www.facebook.com/profile.php?id=100001870961146 | Karate · Facebook
+odkaz: https://www.instagram.com/ondrej.lipka | Karate · Instagram
+odkaz: https://www.facebook.com/TanecniSkolaMPlusOlomouc | M-Plus · Facebook
+odkaz: https://www.instagram.com/mplusolomouc | M-Plus · Instagram
 
 Kromě činkárny máme i sál 90 m² s vlastní šatnou. A děje se tam toho hodně:
 
 - 💃 Lady styling Bachata & Salsa s Danou Spurnou, každé pondělí (začátečnice 17:00, pokročilé 18:15)
-- 🥋 karate
-- 🕺 tance s taneční školou M-Plus
+- 🥋 Kyokushin Karate Olomouc s Ondřejem Lipkou
+- 🕺 Taneční škola M-Plus Olomouc
 
 Chcete si to zkusit? Ozvěte se přímo lektorům, nováčky rádi uvidí. 👋
 
