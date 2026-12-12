@@ -17,7 +17,7 @@ Ankety: hlasovací pult s tlačítky A/B/C, nálepku Anketa přidáš pod nápis
 | 10. 12. | Radar | Jste tady noví? Máme vás na radaru. |
 | 11. 12. | Přísně tajné | Bunkr má nepsaná pravidla. Znáš je všechny? |
 | 12. 12. | Morseovka (SOBOTA) | Kde je v sobotu večer nejlíp? Nápověda: pod zemí. |
-| 13. 12. | Přísně tajné | Za zdí činkárny se děje něco úplně jiného. |
+| 13. 12. | Zeď (rozpadne se, za ní žlutá) | Za zdí činkárny se děje… něco úplně jiného. |
 | 14. 12. | Anketa (pult) | Kolik zvedne David na ramena (stroj)? 80 / 100 / 120 kg (správně 120 kg, 20×) |
 | 15. 12. | Sprej přes šablonu | Venku šero. Za dvířky světlo. |
 | 16. 12. | Trezor 16.12 | Jen dnes. Zítra už ne. (jen s akcí Reva Sport) |
