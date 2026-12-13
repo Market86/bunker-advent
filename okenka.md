@@ -142,7 +142,7 @@ odkaz: https://www.instagram.com/ondrej.lipka | Karate · Instagram
 odkaz: https://www.facebook.com/TanecniSkolaMPlusOlomouc | M-Plus · Facebook
 odkaz: https://www.instagram.com/mplusolomouc | M-Plus · Instagram
 
-Kromě činkárny máme i sál 90 m² s vlastní šatnou. A děje se tam toho hodně:
+Bunkr není jen o železe. Máme i sál 90 m² s vlastní šatnou a děje se tam toho hodně:
 
 - 💃 Lady styling Bachata & Salsa s Danou Spurnou, každé pondělí (začátečnice 17:00, pokročilé 18:15)
 - 🥋 Kyokushin Karate Olomouc s Ondřejem Lipkou
