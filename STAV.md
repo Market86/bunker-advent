@@ -20,8 +20,8 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 11 | Nepsaná pravidla Bunkru (grafika) | Přísně tajné | ✅ |
 | 12 | Sobotní večer hraje podle vás (písničky od lidí) | Morseovka | ✅ obsluha musí večer pouštět přání |
 | 13 | Co se děje v sále (bachata, karate, tance) | Zeď | ✅ |
-| 14 | Hádej Davidův rekord (tlak na ramena, 120 kg 20×) | Anketa | ✅ video |
-| 15 | Solárium | Obří číslo | ⏳ cena permanentky na solárium |
+| 14 | Solárium | Obří číslo | ✅ |
+| 15 | Hádej Davidův rekord (tlak na ramena, 120 kg 20×) | Anketa | ⏳ video |
 | 16 | Jen dnes u Reva Sport | Trezor | ⏳ jednodenní akce + odkaz (jinak okénko vyměnit) · 📷 |
 | 17 | Masér se vrací (fotka masérny) | Morseovka | ✅ |
 | 18 | Výzva: přiveď parťáka (vstup zdarma) | Anketa | ✅ |

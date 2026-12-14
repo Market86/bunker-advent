@@ -153,6 +153,17 @@ Chcete si to zkusit? Ozvěte se přímo lektorům, nováčky rádi uvidí. 👋
 Vedete lekce a hledáte prostor? Napište nám na bunkertimpo@gmail.com nebo do zpráv na Facebooku či Instagramu a termín spolu domluvíme.
 
 ## 14
+nadpis: Venku šedivo, v Bunkru léto
+foto: fotky/15.jpg
+zona: zluta
+
+Prosinec, kdy jsme všichni bledí jako stěna. 🥶 Pár minut v soláriu a vypadáš jako po týdnu na Kanárech. 🏝️
+
+Po tréninku rovnou do solária, bez dalšího ježdění. ☀️
+
+Tip na dárek: permanentka na solárium. Zeptej se na recepci. 🎁
+
+## 15
 nadpis: Hádej Davidův rekord
 foto: fotky/14-david3.mp4
 zvuk: ano
@@ -162,17 +173,6 @@ Kolik zvedne náš trenér David na tlaku na ramena na stroji? Ve story jste tip
 Správná odpověď: 120 kg, a to 20× v plném rozsahu! 🏋️
 
 Chceš se jednou dostat taky tak daleko? Zeptej se Davida, jak na to.
-
-## 15
-nadpis: Venku šedivo, v Bunkru léto
-foto: fotky/15.jpg
-zona: zluta
-
-Prosinec, kdy jsme všichni bledí jako stěna. 🥶 Pár minut v soláriu a vypadáš jako po týdnu na Kanárech. 🏝️
-
-Po tréninku rovnou do solária, bez dalšího ježdění. ☀️
-
-Tip na dárek: permanentka na solárium. [cena]
 
 ## 16
 nadpis: Jen dnes u Reva Sport
