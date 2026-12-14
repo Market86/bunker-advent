@@ -19,7 +19,7 @@ Ankety: hlasovací pult s tlačítky A/B/C, nálepku Anketa přidáš pod nápis
 | 12. 12. | Morseovka (SOBOTA) | Kde je v sobotu večer nejlíp? Nápověda: pod zemí. |
 | 13. 12. | Zeď (rozpadne se, za ní žlutá) | Za jednou ze zdí se děje… něco úplně jiného. |
 | 14. 12. | Sprej přes šablonu | Venku šero. Za dvířky světlo. |
-| 15. 12. | Anketa (pult) | Kolik zvedne David na ramena (stroj)? 80 / 100 / 120 kg (správně 120 kg, 20×) |
+| 15. 12. | Anketa (pult) | David má 120 kg. Kolikrát to zvedne? 5× / 10× / 20× (správně 20×) |
 | 16. 12. | Trezor 16.12 | Jen dnes. Zítra už ne. (jen s akcí Reva Sport) |
 | 17. 12. | Morseovka (MASER) | Někdo je zpátky v Bunkru… |
 | 18. 12. | Anketa (pult) | S kým nejradši trénuješ? Sólo / S parťákem / S partou |

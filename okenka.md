@@ -164,13 +164,13 @@ Po tréninku rovnou do solária, bez dalšího ježdění. ☀️
 Tip na dárek: permanentka na solárium. Zeptej se na recepci. 🎁
 
 ## 15
-nadpis: Hádej Davidův rekord
+nadpis: Kolikrát to David dá?
 foto: fotky/15-david.mp4
 zvuk: ano
 
-Kolik zvedne náš trenér David na tlaku na ramena na stroji? Ve story jste tipovali… 🤔
+Náš trenér David má na stroji na tlak na ramena 120 kg. Kolikrát to zvedne? Ve story jste tipovali… 🤔
 
-Správná odpověď: 120 kg, a to 20× v plném rozsahu! 🏋️
+Správná odpověď: 20×, a to v plném rozsahu! 🏋️
 
 Chceš se jednou dostat taky tak daleko? Zeptej se Davida, jak na to.
 
