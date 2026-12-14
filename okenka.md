@@ -165,7 +165,7 @@ Tip na dárek: permanentka na solárium. Zeptej se na recepci. 🎁
 
 ## 15
 nadpis: Hádej Davidův rekord
-foto: fotky/14-david3.mp4
+foto: fotky/15-david.mp4
 zvuk: ano
 
 Kolik zvedne náš trenér David na tlaku na ramena na stroji? Ve story jste tipovali… 🤔
