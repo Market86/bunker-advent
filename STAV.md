@@ -22,7 +22,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 13 | Co se děje v sále (bachata, karate, tance) | Zeď | ✅ |
 | 14 | Solárium | Obří číslo | ✅ |
 | 15 | Hádej Davidův rekord (tlak na ramena, 120 kg 20×) | Anketa | ⏳ video |
-| 16 | Jen dnes u Reva Sport | Trezor | ⏳ jednodenní akce + odkaz (jinak okénko vyměnit) · 📷 |
+| 16 | Jen dnes na baru (Reva Sport: shake 29 Kč, BCAA 299 Kč) | Trezor | ✅ |
 | 17 | Masér se vrací (fotka masérny) | Morseovka | ✅ |
 | 18 | Výzva: přiveď parťáka (vstup zdarma) | Anketa | ✅ |
 | 19 | Anketa: kdy trénuješ | Obří číslo | ✅ grafika |

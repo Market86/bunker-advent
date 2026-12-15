@@ -175,13 +175,16 @@ Správná odpověď: 20×, a to v plném rozsahu! 🏋️
 Chceš se jednou dostat taky tak daleko? Zeptej se Davida, jak na to.
 
 ## 16
-nadpis: Jen dnes u Reva Sport
-foto: fotky/16.jpg
-odkaz: [odkaz na Reva Sport] | Reva Sport
+nadpis: Jen dnes na baru
+foto: fotky/16.jpg, fotky/16b.jpg
+odkaz: https://www.instagram.com/revasport_olomouc | Reva Sport na Instagramu
 
-Doplňky za lepší ceny? Jen dnes: [akce – např. sleva X % s kódem BUNKER]. 🛒
+Dneska máme na recepci dvě nadílky od Reva Sport: 🎁
 
-A s permanentkou Bunkru máš u Reva Sport lepší ceny i po zbytek roku.
+- 🥤 Protein Shake (jahoda se smetanou nebo fudge brownie) za 29 Kč místo 40 Kč, to je o 27 % levněji
+- 💪 Rule 1 BCAA, celé balení na 60 dávek, za 299 Kč místo 350 Kč
+
+Platí jen dnes, dokud zásoby stačí. Zítra už zase za běžné ceny.
 
 ## 17
 nadpis: Masér je zpátky
