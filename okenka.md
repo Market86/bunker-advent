@@ -251,7 +251,7 @@ Po Novém roce spouštíme v Bunkru výzvu, do které se zapojí každý, i bez 
 
 ## 23
 nadpis: Poslední trénink před Vánoci
-foto: fotky/23-svatky2.jpg
+foto: fotky/23-svatky3.jpg
 
 Dneska je poslední šance dát si trénink před Vánoci. 💪 Ať se cukroví lépe vejde. 😉
 
