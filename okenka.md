@@ -187,13 +187,15 @@ Zastav se na recepci pro dvě akční pecky od Reva Sport: 🎁
 Akce platí jen do vyprodání zásob – zítra už zase za plnou cenu!
 
 ## 17
-nadpis: Masér je zpátky
+nadpis: Masáže se vracejí
 foto: fotky/17-maserna.jpg
 zona: zluta
+odkaz: https://www.instagram.com/bunker_timpo | Instagram
+odkaz: https://www.facebook.com/bunkertimpo | Facebook
 
-Věděli jste, že v Bunkru máme zase maséra? 💆 Po těžkém tréninku si necháš promnout záda.
+Máme dobrou zprávu: do Bunkru se vracejí masáže! 💆 Ideální tečka po těžkém tréninku.
 
-Na termín se zeptej na recepci.
+Termíny a podrobnosti ladíme a brzy vám dáme vědět. Sledujte nás na Instagramu a Facebooku, ať vám nic neuteče. 👀
 
 ## 18
 nadpis: Výzva: přiveď parťáka
