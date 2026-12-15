@@ -179,12 +179,12 @@ nadpis: Jen dnes na baru
 foto: fotky/16.jpg, fotky/16b.jpg
 odkaz: https://www.instagram.com/revasport_olomouc | Reva Sport na Instagramu
 
-Dneska máme na recepci dvě nadílky od Reva Sport: 🎁
+Zastav se na recepci pro dvě akční pecky od Reva Sport: 🎁
 
-- 🥤 Protein Shake (jahoda se smetanou nebo fudge brownie) za 29 Kč místo 40 Kč, to je o 27 % levněji
-- 💪 Rule 1 BCAA, celé balení na 60 dávek, za 299 Kč místo 350 Kč
+- 🥤 Protein Shake (jahoda se smetanou / fudge brownie) za 29 Kč (běžně 40 Kč)
+- 💪 Rule 1 BCAA (celé balení, 60 dávek) za 299 Kč (běžně 350 Kč)
 
-Platí jen dnes, dokud zásoby stačí. Zítra už zase za běžné ceny.
+Akce platí jen do vyprodání zásob – zítra už zase za plnou cenu!
 
 ## 17
 nadpis: Masér je zpátky
