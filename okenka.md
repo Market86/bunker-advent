@@ -176,7 +176,7 @@ Chceš se jednou dostat taky tak daleko? Zeptej se Davida, jak na to.
 
 ## 16
 nadpis: Jen dnes na baru
-foto: fotky/16.jpg, fotky/16b.jpg
+foto: fotky/16-shake.jpg, fotky/16-bcaa.jpg
 odkaz: https://www.instagram.com/revasport_olomouc | Reva Sport na Instagramu
 
 Zastav se na recepci pro dvě akční pecky od Reva Sport: 🎁
