@@ -220,7 +220,7 @@ Mise splněna? Vyfoť se u našich dveří a označ nás. 📍
 
 ## 20
 nadpis: Proteinové kuličky bez pečení
-foto: fotky/20-suroviny.jpg, fotky/20.jpg
+foto: fotky/20-kulicky.jpg, fotky/20-suroviny.jpg, fotky/20-misa.jpg, fotky/20-tac.jpg
 
 Cukroví, po kterém nemusíš do Bunkru dvakrát. 🍪
 
@@ -231,7 +231,7 @@ Cukroví, po kterém nemusíš do Bunkru dvakrát. 🍪
 - trochu mléka, aby to drželo pohromadě
 - kokos na obalení
 
-Všechno smíchej, vytvaruj kuličky, obal je v kokosu a dej na hodinu do lednice. Hotovo.
+Všechno smíchej, vytvaruj kuličky, obal je v kokosu a dej na hodinu do lednice. Hotovo. Vyjde cca 30 ks.
 
 ## 21
 nadpis: Ranní ptáče, nebo noční sova?
