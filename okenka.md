@@ -226,7 +226,7 @@ Cukroví, po kterém nemusíš do Bunkru dvakrát. 🍪
 
 - 100 g ovesných vloček
 - 30 g vanilkového proteinu (1 odměrka)
-- 2 lžíce arašídového másla
+- 2 lžíce arašídového másla (nebo rozmačkaný zralý banán)
 - 2–3 lžíce medu
 - trochu mléka, aby to drželo pohromadě
 - kokos na obalení
