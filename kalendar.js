@@ -394,7 +394,7 @@
       obrazky[poradi % obrazky.length].classList.remove("aktivni");
       poradi++;
       obrazky[poradi % obrazky.length].classList.add("aktivni");
-    }, 4000);
+    }, 2500);
 
     document.getElementById("okno-datum").textContent =
       "OKÉNKO " + cislo + " · " + denVTydnu(cislo) + " " + cislo + ". 12.";
