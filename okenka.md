@@ -220,7 +220,7 @@ Mise splněna? Vyfoť se u našich dveří a označ nás. 📍
 
 ## 20
 nadpis: Proteinové kuličky bez pečení
-foto: fotky/20.jpg
+foto: fotky/20-suroviny.jpg, fotky/20.jpg
 
 Cukroví, po kterém nemusíš do Bunkru dvakrát. 🍪
 
