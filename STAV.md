@@ -25,9 +25,9 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 16 | Jen dnes na baru (Reva Sport: shake 29 Kč, BCAA 299 Kč) | Trezor | ✅ |
 | 17 | Masér se vrací (fotka masérny) | Morseovka | ✅ |
 | 18 | Výzva: přiveď parťáka (vstup zdarma) | Anketa | ✅ |
-| 19 | Anketa: kdy trénuješ | Obří číslo | ✅ grafika |
+| 19 | Mise: najdi Bunker | Radar | ✅ grafika |
 | 20 | Proteinové kuličky (recept) | Přísně tajné | 📷 |
-| 21 | Mise: najdi Bunker | Radar | ✅ grafika |
+| 21 | Anketa: kdy trénuješ | Obří číslo | ✅ grafika |
 | 22 | Panika z novoročních předsevzetí? (upoutávka na lednovou výzvu) | Trezor | ✅ |
 | 23 | Poslední trénink před Vánoci + otevírací doba (grafika) | Anketa | ✅ |
 | 24 | Finále, poděkování a přání | Páka Z → O | 📷 |

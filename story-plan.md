@@ -23,9 +23,9 @@ Ankety: hlasovací pult s tlačítky A/B/C, nálepku Anketa přidáš pod nápis
 | 16. 12. | Trezor 16.12 | Jen dnes. Zítra už ne. (jen s akcí Reva Sport) |
 | 17. 12. | Morseovka (MASER) | Někdo je zpátky v Bunkru… |
 | 18. 12. | Anketa (pult) | S kým nejradši trénuješ? Sólo / S parťákem / S partou |
-| 19. 12. | Sprej přes šablonu | Ranní ptáče, nebo noční sova? |
+| 19. 12. | Radar | Mise pro detektivy. |
 | 20. 12. | Přísně tajné | Pořád řešíš kalorie? Dneska už nemusíš. |
-| 21. 12. | Radar | Mise pro detektivy. |
+| 21. 12. | Sprej přes šablonu | Ranní ptáče, nebo noční sova? |
 | 22. 12. | Trezor 22.12 | Panika? Klid. Ještě to stihneš. |
 | 23. 12. | Anketa (pult) | Dáš ještě trénink před Vánoci? Jasně / Možná / Až po svátcích |
 | 24. 12. | Páka Z → O | Poslední dvířka. Otevři je. |

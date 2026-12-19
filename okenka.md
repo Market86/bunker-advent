@@ -206,12 +206,17 @@ Ve dvou se líp dřepuje i hecuje. Vezmi kámoše nebo kámošku na trénink a p
 Odměna? Tvůj parťák má dneska vstup zdarma. 🎁
 
 ## 19
-nadpis: Ranní ptáče, nebo noční sova?
-foto: fotky/19-kdy2.jpg
-odkaz: https://www.instagram.com/bunker_timpo | Instagram
-odkaz: https://www.facebook.com/bunkertimpo | Facebook
+nadpis: Mise: najdi Bunker
+foto: fotky/21-mise3.jpg
 
-Kdy nejradši trénuješ? Ráno 🌅, odpoledne ☕, nebo večer 🌙? Hlasuj v naší story na Instagramu nebo Facebooku, výsledky ukážeme zítra.
+Najít nás je tvůj první trénink. 😄 Tady je tajná mapa:
+
+- zaparkuj přímo u OD Timpo
+- jdi k bočnímu vchodu ze strany Stiborovy
+- dolů po schodech
+- žluté dveře jsou střelnice Gunsport, ty naše jsou hned vedle
+
+Mise splněna? Vyfoť se u našich dveří a označ nás. 📍
 
 ## 20
 nadpis: Proteinové kuličky bez pečení
@@ -229,17 +234,12 @@ Cukroví, po kterém nemusíš do Bunkru dvakrát. 🍪
 Všechno smíchej, vytvaruj kuličky, obal je v kokosu a dej na hodinu do lednice. Hotovo.
 
 ## 21
-nadpis: Mise: najdi Bunker
-foto: fotky/21-mise3.jpg
+nadpis: Ranní ptáče, nebo noční sova?
+foto: fotky/19-kdy2.jpg
+odkaz: https://www.instagram.com/bunker_timpo | Instagram
+odkaz: https://www.facebook.com/bunkertimpo | Facebook
 
-Najít nás je tvůj první trénink. 😄 Tady je tajná mapa:
-
-- zaparkuj přímo u OD Timpo
-- jdi k bočnímu vchodu ze strany Stiborovy
-- dolů po schodech
-- žluté dveře jsou střelnice Gunsport, ty naše jsou hned vedle
-
-Mise splněna? Vyfoť se u našich dveří a označ nás. 📍
+Kdy nejradši trénuješ? Ráno 🌅, odpoledne ☕, nebo večer 🌙? Hlasuj v naší story na Instagramu nebo Facebooku, výsledky ukážeme zítra.
 
 ## 22
 nadpis: Panika z novoročních předsevzetí?
