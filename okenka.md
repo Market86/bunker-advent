@@ -246,6 +246,7 @@ nadpis: Bunkr pamatuje
 foto: fotky/22-pamatuje.jpg
 odkaz: https://www.instagram.com/bunker_timpo | Instagram
 odkaz: https://www.facebook.com/bunkertimpo | Facebook
+odkaz: mailto:bunkertimpo@gmail.com?subject=Fotka%20do%20S%C3%ADn%C4%9B%20sl%C3%A1vy%20Bunkru&body=Ahoj%2C%20pos%C3%ADl%C3%A1m%20fotku%20z%20Bunkru.%20Rok%20/%20kdo%20je%20na%20fotce%3A%20 | Poslat fotku e-mailem
 
 V Bunkru se trénuje přes 30 let. 🏋️ Máš odsud nějakou fotku? Z devadesátek, z doby před rekonstrukcí, nebo klidně z loňska. Pošli nám ji!
 

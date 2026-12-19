@@ -409,7 +409,7 @@
       var url = bezpecnyOdkaz((casti[0] || "").trim());
       if (!url) return;
       var a = el("a", "tlacitko tlacitko--odkaz", (casti[1] || "Více").trim());
-      a.href = url; a.target = "_blank"; a.rel = "noopener";
+      a.href = url; if (/^https?:/i.test(url)) { a.target = "_blank"; a.rel = "noopener"; }
       tlacitka.insertBefore(a, sdilet);
     });
 
