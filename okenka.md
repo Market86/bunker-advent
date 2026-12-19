@@ -242,12 +242,16 @@ odkaz: https://www.facebook.com/bunkertimpo | Facebook
 Kdy nejradši trénuješ? Ráno 🌅, odpoledne ☕, nebo večer 🌙? Hlasuj v naší story na Instagramu nebo Facebooku, výsledky ukážeme zítra.
 
 ## 22
-nadpis: Panika z novoročních předsevzetí?
-foto: fotky/22-vyzva.jpg
+nadpis: Bunkr pamatuje
+foto: fotky/22-pamatuje.jpg
+odkaz: https://www.instagram.com/bunker_timpo | Instagram
+odkaz: https://www.facebook.com/bunkertimpo | Facebook
 
-Klid. Máme pro vás plán. 💪
+V Bunkru se trénuje přes 30 let. 🏋️ Máš odsud nějakou fotku? Z devadesátek, z doby před rekonstrukcí, nebo klidně z loňska. Pošli nám ji!
 
-Po Novém roce spouštíme v Bunkru výzvu, do které se zapojí každý, i bez permanentky. Víc prozradíme po Vánocích. 👀
+Nejlepší kousky dáme do naší nové Síně slávy Bunkru. 📸
+
+Fotky posílej do zpráv na Instagramu nebo Facebooku, případně na bunkertimpo@gmail.com. Posláním souhlasíš se zveřejněním, a pokud jsou na fotce další lidé, dej jim vědět.
 
 ## 23
 nadpis: Poslední trénink před Vánoci

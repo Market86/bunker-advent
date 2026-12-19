@@ -28,7 +28,7 @@ Legenda: ✅ hotovo · ⏳ chybí údaj · 📷 chybí fotka (nepovinné, bez n�
 | 19 | Mise: najdi Bunker | Radar | ✅ grafika |
 | 20 | Proteinové kuličky (recept) | Přísně tajné | 📷 |
 | 21 | Anketa: kdy trénuješ | Obří číslo | ✅ grafika |
-| 22 | Panika z novoročních předsevzetí? (upoutávka na lednovou výzvu) | Trezor | ✅ |
+| 22 | Bunkr pamatuje: pošli starou fotku (Síň slávy) | Trezor | ⏳ story · 📷 stará fotka? |
 | 23 | Poslední trénink před Vánoci + otevírací doba (grafika) | Anketa | ✅ |
 | 24 | Finále, poděkování a přání | Páka Z → O | 📷 |
 
