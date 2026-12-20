@@ -222,7 +222,7 @@ Mise splněna? Vyfoť se u našich dveří a označ nás. 📍
 nadpis: Proteinové kuličky bez pečení
 foto: fotky/20-tac.jpg, fotky/20-suroviny.jpg, fotky/20-misa.jpg
 
-Cukroví, po kterém nemusíš do Bunkru dvakrát. 🍪
+Cukroví, které klidně sníš i po tréninku. 🍪
 
 - 100 g ovesných vloček
 - 30 g vanilkového proteinu (1 odměrka)
