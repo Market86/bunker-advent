@@ -274,6 +274,6 @@ foto: fotky/24-tym3.jpg
 
 Štědrý den! Díky, že jste s námi v prvním roce Bunkru.
 
-V novém roce na viděnou v Bunkru. Nový rok, nová forma. 💪
+V novém roce na viděnou pod zemí. Nový rok, nová forma. 💪
 
 Krásné svátky! 🎄✨
