@@ -247,8 +247,6 @@ Bunkr je tu pro všechny:
 - 🌙 Noční sova: Po–Pá trénuješ až do 21:00.
 - ☕ Víkendový typ: So–Ne 9–12 a 17–20, nově i v sobotu odpoledne.
 
-Přes svátky máme otevřeno trochu jinak, podrobnosti brzy.
-
 ## 22
 nadpis: Bunkr pamatuje
 foto: fotky/22-pamatuje.jpg
