@@ -239,7 +239,15 @@ foto: fotky/19-kdy2.jpg
 odkaz: https://www.instagram.com/bunker_timpo | Instagram
 odkaz: https://www.facebook.com/bunkertimpo | Facebook
 
-Kdy nejradši trénuješ? Ráno 🌅, odpoledne ☕, nebo večer 🌙? Hlasuj v naší story na Instagramu nebo Facebooku, výsledky ukážeme zítra.
+Kdy nejradši trénuješ? Hlasuj v naší story, výsledky ukážeme zítra. 🗳️
+
+Bunkr je tu pro všechny:
+
+- 🌅 Ranní ptáče: ve všední dny otevíráme už v 6:00.
+- 🌙 Noční sova: Po–Pá trénuješ až do 21:00.
+- ☕ Víkendový typ: So–Ne 9–12 a 17–20, nově i v sobotu odpoledne.
+
+Přes svátky máme otevřeno trochu jinak, podrobnosti brzy.
 
 ## 22
 nadpis: Bunkr pamatuje
