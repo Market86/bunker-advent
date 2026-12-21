@@ -249,7 +249,7 @@ Bunkr je tu pro všechny:
 
 ## 22
 nadpis: Bunkr pamatuje
-foto: fotky/22-stara.jpg, fotky/22-pamatuje.jpg
+foto: fotky/22-stara2.jpg, fotky/22-pamatuje.jpg
 odkaz: https://www.instagram.com/bunker_timpo | Instagram
 odkaz: https://www.facebook.com/bunkertimpo | Facebook
 odkaz: mailto:bunkertimpo@gmail.com?subject=Fotka%20do%20S%C3%ADn%C4%9B%20sl%C3%A1vy%20Bunkru&body=Ahoj%2C%20pos%C3%ADl%C3%A1m%20fotku%20z%20Bunkru.%20Rok%20/%20kdo%20je%20na%20fotce%3A%20 | Poslat fotku e-mailem
