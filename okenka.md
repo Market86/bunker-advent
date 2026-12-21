@@ -245,7 +245,7 @@ Bunkr je tu pro všechny:
 
 - 🌅 Ranní ptáče: ve všední dny otevíráme už v 6:00.
 - 🌙 Noční sova: Po–Pá trénuješ až do 21:00.
-- ☕ Víkendový typ: So–Ne 9–12 a 17–20, nově i v sobotu odpoledne.
+- ☕ Víkendový typ: So–Ne 9–12 a 17–20.
 
 ## 22
 nadpis: Bunkr pamatuje
