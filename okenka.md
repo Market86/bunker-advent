@@ -270,7 +270,7 @@ Jak máme otevřeno přes svátky, najdete na obrázku. Uložte si ho, ať nesto
 
 ## 24
 nadpis: Je to tady
-foto: fotky/24-tym2.jpg
+foto: fotky/24-tym3.jpg
 
 Štědrý den! Díky, že jste s námi v prvním roce Bunkru.
 
