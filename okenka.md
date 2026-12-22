@@ -266,7 +266,7 @@ foto: fotky/23-svatky3.jpg
 
 Dneska je poslední šance dát si trénink před Vánoci. 💪 Ať se cukroví lépe vejde. 😉
 
-Jak máme otevřeno přes svátky, najdete na obrázku. Uložte si ho, ať nestojíte před zavřenými dveřmi. 🎄
+Mrkněte, jak máme otevřeno přes svátky, ať nestojíte před zavřenými dveřmi. 🎄
 
 ## 24
 nadpis: Je to tady
