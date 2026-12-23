@@ -264,9 +264,11 @@ Fotky posílej do zpráv na Instagramu nebo Facebooku, případně na bunkertimp
 nadpis: Poslední trénink před Vánoci
 foto: fotky/23-svatky3.jpg
 
-Dneska je poslední šance dát si trénink před Vánoci. 💪 Ať se cukroví lépe vejde. 😉
+Dneska je poslední šance dát si trénink před Vánoci. 💪 Ať do svátků vstoupíš v pohodě. 😉
 
 Mrkněte, jak máme otevřeno přes svátky, ať nestojíte před zavřenými dveřmi. 🎄
+
+Ještě ti chybí dárek? 🎁 Na recepci máme dárkové poukazy od 500 do 10 000 Kč nebo permanentky. Dneska do 21:00, zítra ještě od 9 do 12.
 
 ## 24
 nadpis: Je to tady
